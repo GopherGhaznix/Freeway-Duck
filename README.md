@@ -8,14 +8,6 @@
 - **🚫 Block Entire Sentence**: Toggleable mode to remove the entire sentence containing a profanity instead of just masking the word.
 - **🎨 Customizable Censorship**: Choose your own censor character (e.g., `*`, `#`, `[CENSORED]`).
 
-## 🚀 Installation
-
-1.  **Download/Clone** this repository.
-2.  Move the `Freeway-Duck` folder into your Freeway Plugins directory:
-    - **macOS**: `~/Library/Application Support/Freeway/Plugins/`
-3.  Restart Freeway or refresh the Plugins list in **Preferences → Plugins**.
-4.  Toggle **Duck** to ON. Freeway will automatically install the necessary Python dependencies (`alt-profanity-check`, `better-profanity`).
-
 ## ⚙️ Configuration
 
 Once enabled, you can customize Duck in the plugin settings:
